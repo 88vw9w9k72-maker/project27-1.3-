@@ -1,0 +1,18 @@
+{
+  "name": "PROJECT 27",
+  "short_name": "PROJECT 27",
+  "description": "Build yourself. Every day.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#05070b",
+  "theme_color": "#05070b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
